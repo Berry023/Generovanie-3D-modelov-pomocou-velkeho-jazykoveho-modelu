@@ -1,0 +1,1 @@
+# Generovanie-3D-modelov-pomocou-velkeho-jazykoveho-modelu
