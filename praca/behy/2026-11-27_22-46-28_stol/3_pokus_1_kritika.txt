@@ -1,0 +1,8 @@
+STATUS: PROBLEMS
+- Nohy nie sú umiestnené tak, aby sa ich spodok dotýkal podlahy (z=0). Spodok nohy je v z = 0, ale stôlisko je umiestnené v z = -0.375.
+- Stôlisko nie je v správnej výške. Stôlisko má výšku 0.75, ale podlaha je na z=0, takže stôlisko by malo byť umiestnené v z = 0.
+- Stôlisko nie je v logickej polohе. Stôlisko by malo byť na nohách, nie vedľa nich.
+
+Riešenia:
+- Umiestni stôlisko tak, aby sa spodok stôliska dotýkal podlahy (z = 0).
+- Umiestni stôlisko na nohách.

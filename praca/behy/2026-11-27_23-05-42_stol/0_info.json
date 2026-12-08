@@ -1,0 +1,49 @@
+{
+  "zadanie": "stôl",
+  "model_text": "qwen2.5:7b",
+  "model_kod": "qwen2.5-coder:7b",
+  "mock": false,
+  "spustenie": "2026-11-27T23:05:42",
+  "casy_s": {
+    "koncept": 5.7,
+    "plan": 2.7,
+    "pokus_0": 11.2,
+    "pokus_1": 10.4,
+    "pokus_2": 10.1,
+    "pokus_3": 10.2,
+    "spolu": 50.4
+  },
+  "pokusy": [
+    {
+      "pokus": 0,
+      "chyby": 1,
+      "upozornenia": 0,
+      "platna_struktura": true,
+      "posun_na_podlahu_m": -0.0
+    },
+    {
+      "pokus": 1,
+      "chyby": 1,
+      "upozornenia": 0,
+      "platna_struktura": true,
+      "posun_na_podlahu_m": -0.0
+    },
+    {
+      "pokus": 2,
+      "chyby": 1,
+      "upozornenia": 0,
+      "platna_struktura": true,
+      "posun_na_podlahu_m": -0.0
+    },
+    {
+      "pokus": 3,
+      "chyby": 1,
+      "upozornenia": 0,
+      "platna_struktura": true,
+      "posun_na_podlahu_m": -0.0
+    }
+  ],
+  "vybrany_pokus": 3,
+  "zostavajuce_chyby": 1,
+  "stav": "ok"
+}

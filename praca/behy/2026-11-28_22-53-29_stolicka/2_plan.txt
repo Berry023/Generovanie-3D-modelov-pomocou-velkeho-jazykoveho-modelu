@@ -1,0 +1,6 @@
+1. noha_predna_lava (valec) - vertikálny pilier vľavo vpredu, od podlahy k sedáku
+2. noha_predna_prava (valec) - vertikálny pilier vpravo vpredu, od podlahy k sedáku
+3. noha_zadna_lava (valec) - vertikálny pilier vľavo vzadu, od podlahy k operadlu
+4. noha_zadna_prava (valec) - vertikálny pilier vpravo vzadu, od podlahy k operadlu
+5. sedak (kocka) - plochá štvorcová časť nad nohami, vo výške približne 45 cm
+6. operadlo (kocka) - vertikálna štvorcová časť na späte, spojená s sedákmi a obsahujúca hlavu

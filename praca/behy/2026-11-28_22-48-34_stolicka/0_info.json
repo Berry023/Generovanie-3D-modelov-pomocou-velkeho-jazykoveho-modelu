@@ -1,0 +1,22 @@
+{
+  "zadanie": "stolicka",
+  "model_text": "qwen2.5:7b",
+  "model_kod": "qwen2.5-coder:7b",
+  "pocet_navrhov": 3,
+  "mock": true,
+  "spustenie": "2026-11-28T22:48:34",
+  "casy_s": {
+    "spolu": 0.0
+  },
+  "navrhy": [
+    {
+      "cislo": 0,
+      "chyby": 0,
+      "casti": 6
+    }
+  ],
+  "opravy": [],
+  "vybrany": "navrh_0",
+  "zostavajuce_chyby": 0,
+  "stav": "ok"
+}

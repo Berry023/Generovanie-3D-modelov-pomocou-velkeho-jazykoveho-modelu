@@ -1,0 +1,17 @@
+{
+  "zadanie": "stôl",
+  "model": "qwen2.5:7b",
+  "mock": false,
+  "spustenie": "2026-11-27T22:46:28",
+  "casy_s": {
+    "koncept": 5.8,
+    "plan": 3.5,
+    "pokus_0": 8.5,
+    "pokus_0_kritika": 3.5,
+    "pokus_1": 10.7,
+    "pokus_1_kritika": 3.9,
+    "pokus_2": 10.3,
+    "spolu": 46.1
+  },
+  "stav": "ok"
+}

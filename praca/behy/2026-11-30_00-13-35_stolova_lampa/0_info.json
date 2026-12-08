@@ -1,0 +1,26 @@
+{
+  "zadanie": "stolová lampa",
+  "model_text": "qwen2.5:7b",
+  "model_kod": "qwen2.5-coder:7b",
+  "pocet_navrhov": 3,
+  "prompty": "en",
+  "mock": false,
+  "spustenie": "2026-11-30T00:13:35",
+  "casy_s": {
+    "koncept": 6.5,
+    "plan": 1.2,
+    "navrh_0": 9.1,
+    "spolu": 16.9
+  },
+  "navrhy": [
+    {
+      "cislo": 0,
+      "chyby": 0,
+      "casti": 3
+    }
+  ],
+  "opravy": [],
+  "vybrany": "navrh_0",
+  "zostavajuce_chyby": 0,
+  "stav": "ok"
+}

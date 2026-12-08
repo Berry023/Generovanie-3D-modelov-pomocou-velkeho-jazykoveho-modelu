@@ -1,0 +1,9 @@
+1. sedenie (kocka) - horytané plošné čiastočné časť výšky lavičky, asi 40 cm výška, 80 cm šírka, 150 cm dĺžka
+2. zábranica_predna_lava (kocka) - plocha na krajoch sedenia vľavo vpredu
+3. zábranica_predna_prava (kocka) - plocha na krajoch sedenia vpravo vpredu
+4. zábranica_zadna_lava (kocka) - plocha na krajoch sedenia vľavo vzadu
+5. zábranica_zadna_prava (kocka) - plocha na krajoch sedenia vpravo vzadu
+6. opora_predna_lava (kužeľ) - dolný kuželovitý objekt pod prednú leviacu nohu
+7. opora_predna_prava (kužeľ) - dolný kuželovitý objekt pod prednú pravú nohu
+8. opora_zadna_lava (kužeľ) - dolný kuželovitý objekt pod zadnú leviacu nohu
+9. opora_zadna_prava (kužeľ) - dolný kuželovitý objekt pod zadnú pravú nohu

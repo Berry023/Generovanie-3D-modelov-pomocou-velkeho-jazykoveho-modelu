@@ -1,0 +1,8 @@
+1. body_base (sphere) - main part, at the bottom
+2. body_middle (sphere) - on top of the body_base, centered
+3. body_head (sphere) - on top of the body_middle, centered
+4. nose (cone) - on the body_head, in the front center
+5. eye_left (sphere) - on the body_head, in the left side near the top
+6. eye_right (sphere) - on the body_head, in the right side near the top
+7. hat (cylinder) - on top of the body_head, centered and slightly tilted forward
+8. pompom (sphere) - on top of the hat, centered

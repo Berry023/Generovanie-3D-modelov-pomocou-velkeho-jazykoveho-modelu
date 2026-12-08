@@ -1,0 +1,125 @@
+{
+  "object_name": "stol",
+  "parts": [
+    {
+      "name": "noha_predna_lava",
+      "primitive": "cylinder",
+      "location": [
+        -0.6,
+        -0.35,
+        0.375
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        0.75
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.64,
+        0.04,
+        0.04
+      ]
+    },
+    {
+      "name": "noha_predna_prava",
+      "primitive": "cylinder",
+      "location": [
+        0.6,
+        -0.35,
+        0.375
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        0.75
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.64,
+        0.04,
+        0.04
+      ]
+    },
+    {
+      "name": "noha_zadna_lava",
+      "primitive": "cylinder",
+      "location": [
+        -0.6,
+        0.35,
+        0.375
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        0.75
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.64,
+        0.04,
+        0.04
+      ]
+    },
+    {
+      "name": "noha_zadna_prava",
+      "primitive": "cylinder",
+      "location": [
+        0.6,
+        0.35,
+        0.375
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        0.75
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.64,
+        0.04,
+        0.04
+      ]
+    },
+    {
+      "name": "stôlisko",
+      "primitive": "cube",
+      "location": [
+        0,
+        0,
+        0.375
+      ],
+      "dimensions": [
+        0.6,
+        0.35,
+        0.75
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.64,
+        0.04,
+        0.04
+      ]
+    }
+  ]
+}

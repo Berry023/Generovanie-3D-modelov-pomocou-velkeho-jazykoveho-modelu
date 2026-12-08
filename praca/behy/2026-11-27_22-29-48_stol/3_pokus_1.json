@@ -1,0 +1,149 @@
+{
+  "object_name": "stol",
+  "parts": [
+    {
+      "name": "noha_predna_lava",
+      "primitive": "cylinder",
+      "location": [
+        -0.4,
+        0,
+        0.6
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        1.2
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "noha_predna_prava",
+      "primitive": "cylinder",
+      "location": [
+        0.4,
+        0,
+        0.6
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        1.2
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "noha_zadna_lava",
+      "primitive": "cylinder",
+      "location": [
+        -0.4,
+        0,
+        0.6
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        1.2
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "noha_zadna_prava",
+      "primitive": "cylinder",
+      "location": [
+        0.4,
+        0,
+        0.6
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        1.2
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "sedak",
+      "primitive": "cube",
+      "location": [
+        0,
+        0,
+        0.375
+      ],
+      "dimensions": [
+        0.4,
+        0.4,
+        0.075
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "operadlo",
+      "primitive": "cube",
+      "location": [
+        0,
+        0,
+        0.9
+      ],
+      "dimensions": [
+        0.4,
+        0.05,
+        0.9
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    }
+  ]
+}

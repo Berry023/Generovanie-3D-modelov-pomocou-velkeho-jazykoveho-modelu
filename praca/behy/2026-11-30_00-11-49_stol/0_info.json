@@ -1,0 +1,26 @@
+{
+  "zadanie": "stôl",
+  "model_text": "qwen2.5:7b",
+  "model_kod": "qwen2.5-coder:7b",
+  "pocet_navrhov": 3,
+  "prompty": "en",
+  "mock": false,
+  "spustenie": "2026-11-30T00:11:49",
+  "casy_s": {
+    "koncept": 5.8,
+    "plan": 2.1,
+    "navrh_0": 15.2,
+    "spolu": 23.1
+  },
+  "navrhy": [
+    {
+      "cislo": 0,
+      "chyby": 0,
+      "casti": 5
+    }
+  ],
+  "opravy": [],
+  "vybrany": "navrh_0",
+  "zostavajuce_chyby": 0,
+  "stav": "ok"
+}

@@ -1,0 +1,81 @@
+import bpy
+
+bpy.ops.object.select_all(action="SELECT")
+bpy.ops.object.delete()
+
+
+def add_part(name, primitive, location, scale, rotation_euler, color):
+    if primitive == "cube":
+        bpy.ops.mesh.primitive_cube_add(location=location)
+    elif primitive == "cylinder":
+        bpy.ops.mesh.primitive_cylinder_add(location=location)
+    elif primitive == "sphere":
+        bpy.ops.mesh.primitive_uv_sphere_add(location=location)
+    elif primitive == "cone":
+        bpy.ops.mesh.primitive_cone_add(location=location)
+
+    obj = bpy.context.active_object
+    obj.name = name
+    obj.scale = scale
+    obj.rotation_euler = rotation_euler
+
+    mat = bpy.data.materials.new(name=name + "_mat")
+    mat.use_nodes = True
+    bsdf = mat.node_tree.nodes["Principled BSDF"]
+    r, g, b = color
+    bsdf.inputs["Base Color"].default_value = (r, g, b, 1.0)
+    obj.data.materials.append(mat)
+
+
+
+add_part(
+    name="noha_predna_lava",
+    primitive="cylinder",
+    location=(-0.19, -0.19, 0.215),
+    scale=(0.02, 0.02, 0.215),
+    rotation_euler=(0, 0, 0),
+    color=(0.55, 0.27, 0.07),
+)
+add_part(
+    name="noha_predna_prava",
+    primitive="cylinder",
+    location=(0.19, -0.19, 0.215),
+    scale=(0.02, 0.02, 0.215),
+    rotation_euler=(0, 0, 0),
+    color=(0.55, 0.27, 0.07),
+)
+add_part(
+    name="noha_zadna_lava",
+    primitive="cylinder",
+    location=(-0.19, 0.19, 0.215),
+    scale=(0.02, 0.02, 0.215),
+    rotation_euler=(0, 0, 0),
+    color=(0.55, 0.27, 0.07),
+)
+add_part(
+    name="noha_zadna_prava",
+    primitive="cylinder",
+    location=(0.19, 0.19, 0.215),
+    scale=(0.02, 0.02, 0.215),
+    rotation_euler=(0, 0, 0),
+    color=(0.55, 0.27, 0.07),
+)
+add_part(
+    name="sedak",
+    primitive="cube",
+    location=(0, 0, 0.45),
+    scale=(0.225, 0.225, 0.02),
+    rotation_euler=(0, 0, 0),
+    color=(0.65, 0.32, 0.1),
+)
+add_part(
+    name="operadlo",
+    primitive="cube",
+    location=(0, 0.21, 0.685),
+    scale=(0.225, 0.015, 0.215),
+    rotation_euler=(0, 0, 0),
+    color=(0.65, 0.32, 0.1),
+)
+
+bpy.ops.object.light_add(type="SUN", location=(5, -5, 8))
+bpy.context.active_object.data.energy = 3.0

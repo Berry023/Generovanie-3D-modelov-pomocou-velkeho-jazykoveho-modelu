@@ -1,0 +1,197 @@
+{
+  "object_name": "snowman",
+  "parts": [
+    {
+      "name": "body_base",
+      "primitive": "sphere",
+      "location": [
+        0.0,
+        0.0,
+        0.15
+      ],
+      "dimensions": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "body_middle",
+      "primitive": "sphere",
+      "location": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "dimensions": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "body_head",
+      "primitive": "sphere",
+      "location": [
+        0.0,
+        0.0,
+        0.475
+      ],
+      "dimensions": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "nose",
+      "primitive": "cone",
+      "location": [
+        0.0,
+        -0.0625,
+        0.475
+      ],
+      "dimensions": [
+        0.02,
+        0.02,
+        0.05
+      ],
+      "rotation_euler": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.8,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "name": "eye_left",
+      "primitive": "sphere",
+      "location": [
+        -0.0472,
+        0.0,
+        0.4975
+      ],
+      "dimensions": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "name": "eye_right",
+      "primitive": "sphere",
+      "location": [
+        0.0472,
+        0.0,
+        0.4975
+      ],
+      "dimensions": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "name": "hat",
+      "primitive": "cylinder",
+      "location": [
+        0.0,
+        0.0,
+        0.5375
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        0.02
+      ],
+      "rotation_euler": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "name": "pompom",
+      "primitive": "sphere",
+      "location": [
+        0.0,
+        0.0,
+        0.5725
+      ],
+      "dimensions": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

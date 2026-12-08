@@ -1,0 +1,4 @@
+STATUS: PROBLEMS
+- Nohy nie sú umiestnené tak, aby sa ich spodok dotýkal podlahy (z=0). Spodok nohy je v z = 0.375, nie v z = 0.
+- Stôlisko nie je umiestnené na správnom mieste. Spodok stôliska by mal byť v z = 0.375 - 0.75/2 = -0.0625, nie v z = 0.375.
+- Rozmery stôliska sú nesprávne. Stôlisko má šírku 0.6 a dĺžku 0.35, nie 120 cm a 70 cm.

@@ -1,0 +1,50 @@
+{
+  "zadanie": "stolička",
+  "model_text": "qwen2.5:7b",
+  "model_kod": "qwen2.5-coder:7b",
+  "pocet_navrhov": 3,
+  "mock": false,
+  "spustenie": "2026-11-28T22:53:29",
+  "casy_s": {
+    "koncept": 9.4,
+    "plan": 6.1,
+    "navrh_0": 19.9,
+    "navrh_1": 14.0,
+    "navrh_2": 13.6,
+    "oprava_1": 17.8,
+    "oprava_2": 17.3,
+    "spolu": 98.1
+  },
+  "navrhy": [
+    {
+      "cislo": 0,
+      "chyby": 6,
+      "casti": 6
+    },
+    {
+      "cislo": 1,
+      "chyby": 2,
+      "casti": 6
+    },
+    {
+      "cislo": 2,
+      "chyby": 6,
+      "casti": 6
+    }
+  ],
+  "opravy": [
+    {
+      "cislo": 1,
+      "chyby": 2,
+      "casti": 6
+    },
+    {
+      "cislo": 2,
+      "chyby": 2,
+      "casti": 6
+    }
+  ],
+  "vybrany": "navrh_1",
+  "zostavajuce_chyby": 2,
+  "stav": "ok"
+}

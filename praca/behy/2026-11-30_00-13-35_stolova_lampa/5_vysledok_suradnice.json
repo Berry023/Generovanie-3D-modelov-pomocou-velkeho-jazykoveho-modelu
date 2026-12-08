@@ -1,0 +1,77 @@
+{
+  "object_name": "desk_lamp",
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "sphere",
+      "location": [
+        0.0,
+        0.0,
+        0.1
+      ],
+      "dimensions": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.5,
+        0.3,
+        0.1
+      ]
+    },
+    {
+      "name": "arm",
+      "primitive": "cylinder",
+      "location": [
+        0.0,
+        0.0,
+        0.325
+      ],
+      "dimensions": [
+        0.02,
+        0.02,
+        0.5
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "name": "shade",
+      "primitive": "cone",
+      "location": [
+        0.0,
+        0.0,
+        0.725
+      ],
+      "dimensions": [
+        0.1,
+        0.1,
+        0.3
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  ]
+}

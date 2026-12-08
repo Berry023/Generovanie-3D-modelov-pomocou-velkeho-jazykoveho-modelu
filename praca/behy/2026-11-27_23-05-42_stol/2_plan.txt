@@ -1,0 +1,5 @@
+1. noha_vpred_lava (kužeľ) - kosoštvorcový pilier vľavo vpred
+2. noha_vpred_prava (kužeľ) - kosoštvorcový pilier vpravo vpred
+3. noha_vzad_lava (kužeľ) - kosoštvorcový pilier vľavo vzad
+4. noha_vzad_prava (kužeľ) - kosoštvorcový pilier vpravo vzad
+5. stôlisko (kocka) - štvrtoholová plocha pre útvar a udržanie výšky stôliska

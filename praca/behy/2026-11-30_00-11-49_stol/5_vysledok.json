@@ -1,0 +1,95 @@
+{
+  "object_name": "dining_table",
+  "parts": [
+    {
+      "name": "top",
+      "primitive": "cube",
+      "dimensions": [
+        1.2,
+        0.7,
+        0.06
+      ],
+      "attach_to": "floor",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "name": "leg_front_left",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.75
+      ],
+      "attach_to": "top",
+      "side": "bottom",
+      "position": "front_left",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "name": "leg_front_right",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.75
+      ],
+      "attach_to": "top",
+      "side": "bottom",
+      "position": "front_right",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "name": "leg_back_left",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.75
+      ],
+      "attach_to": "top",
+      "side": "bottom",
+      "position": "back_left",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "name": "leg_back_right",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.75
+      ],
+      "attach_to": "top",
+      "side": "bottom",
+      "position": "back_right",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.2
+      ]
+    }
+  ]
+}

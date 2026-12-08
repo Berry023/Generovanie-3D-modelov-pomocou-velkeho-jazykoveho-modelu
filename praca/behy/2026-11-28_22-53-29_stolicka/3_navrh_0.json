@@ -1,0 +1,113 @@
+{
+  "object_name": "jedalenka",
+  "parts": [
+    {
+      "name": "noha_predna_lava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.45
+      ],
+      "attach_to": "floor",
+      "side": "bottom",
+      "position": "front_left",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "noha_predna_prava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.45
+      ],
+      "attach_to": "floor",
+      "side": "bottom",
+      "position": "front_right",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "noha_zadna_lava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.45
+      ],
+      "attach_to": "floor",
+      "side": "bottom",
+      "position": "back_left",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "noha_zadna_prava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.45
+      ],
+      "attach_to": "floor",
+      "side": "bottom",
+      "position": "back_right",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "sedak",
+      "primitive": "cube",
+      "dimensions": [
+        0.5,
+        0.5,
+        0.45
+      ],
+      "attach_to": "noha_predna_lava",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "name": "operadlo",
+      "primitive": "cube",
+      "dimensions": [
+        0.5,
+        0.5,
+        0.1
+      ],
+      "attach_to": "sedak",
+      "side": "back",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    }
+  ]
+}

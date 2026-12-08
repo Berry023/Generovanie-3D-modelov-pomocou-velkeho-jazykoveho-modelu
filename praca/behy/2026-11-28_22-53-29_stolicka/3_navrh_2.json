@@ -1,0 +1,113 @@
+{
+  "object_name": "jedalenska_stolicka",
+  "parts": [
+    {
+      "name": "noha_predna_lava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.3
+      ],
+      "attach_to": "floor",
+      "side": "front",
+      "position": "left",
+      "orientation": "up",
+      "color": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "name": "noha_predna_prava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.3
+      ],
+      "attach_to": "floor",
+      "side": "front",
+      "position": "right",
+      "orientation": "up",
+      "color": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "name": "noha_zadna_lava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.3
+      ],
+      "attach_to": "floor",
+      "side": "back",
+      "position": "left",
+      "orientation": "up",
+      "color": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "name": "noha_zadna_prava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.3
+      ],
+      "attach_to": "floor",
+      "side": "back",
+      "position": "right",
+      "orientation": "up",
+      "color": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "name": "sedak",
+      "primitive": "cube",
+      "dimensions": [
+        0.5,
+        0.5,
+        0.3
+      ],
+      "attach_to": "noha_predna_lava",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "name": "operadlo",
+      "primitive": "cube",
+      "dimensions": [
+        0.5,
+        0.1,
+        0.5
+      ],
+      "attach_to": "sedak",
+      "side": "back",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    }
+  ]
+}

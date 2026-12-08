@@ -1,0 +1,149 @@
+{
+  "object_name": "snowman",
+  "parts": [
+    {
+      "name": "body_base",
+      "primitive": "sphere",
+      "dimensions": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "attach_to": "floor",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "body_middle",
+      "primitive": "sphere",
+      "dimensions": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "attach_to": "body_base",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "body_head",
+      "primitive": "sphere",
+      "dimensions": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "attach_to": "body_middle",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "nose",
+      "primitive": "cone",
+      "dimensions": [
+        0.02,
+        0.02,
+        0.05
+      ],
+      "attach_to": "body_head",
+      "side": "front",
+      "position": "center",
+      "orientation": "front",
+      "color": [
+        0.8,
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "name": "eye_left",
+      "primitive": "sphere",
+      "dimensions": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "attach_to": "body_head",
+      "side": "left",
+      "position": "top",
+      "orientation": "up",
+      "color": [
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "name": "eye_right",
+      "primitive": "sphere",
+      "dimensions": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "attach_to": "body_head",
+      "side": "right",
+      "position": "top",
+      "orientation": "up",
+      "color": [
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "name": "hat",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.02
+      ],
+      "attach_to": "body_head",
+      "side": "top",
+      "position": "center",
+      "orientation": "front",
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "name": "pompom",
+      "primitive": "sphere",
+      "dimensions": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "attach_to": "hat",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

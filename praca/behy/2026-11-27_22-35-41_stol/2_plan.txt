@@ -1,0 +1,6 @@
+1. noha_predna_lava (kocka) - štvorec na vľavo vpred
+2. noha_predna_prava (kocka) - štvorec na vpravo vpred
+3. noha_zadna_lava (kocka) - štvorec na vľavo vzadu
+4. noha_zadna_prava (kocka) - štvorec na vpravo vzadu
+5. sedak (kocka) - štvorec nad nohami, výška približne 75 cm
+6. kovový_tienidlo (kocka) - štvorec s ramenom nad sedák, výška približne 70 cm

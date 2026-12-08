@@ -1,0 +1,6 @@
+1. seat (cube) - main part, flat board at sitting height
+2. support_left_front (cylinder) - under the seat, in the front left corner
+3. support_right_front (cylinder) - under the seat, in the front right corner
+4. support_left_back (cylinder) - under the seat, in the back left corner
+5. support_right_back (cylinder) - under the seat, in the back right corner
+6. top (cube) - on top of the seat, covering the entire length and width

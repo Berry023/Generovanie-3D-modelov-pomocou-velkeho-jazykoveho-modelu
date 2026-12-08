@@ -1,0 +1,77 @@
+{
+  "object_name": "snehuliak",
+  "parts": [
+    {
+      "name": "zakladnaya",
+      "primitive": "cube",
+      "dimensions": [
+        0.15,
+        0.15,
+        0.05
+      ],
+      "attach_to": "floor",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.4,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "tloko",
+      "primitive": "sphere",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "attach_to": "zakladnaya",
+      "side": "top",
+      "position": "front",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.3
+      ]
+    },
+    {
+      "name": "telo",
+      "primitive": "cone",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.3
+      ],
+      "attach_to": "tloko",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.5,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "name": "hlava",
+      "primitive": "sphere",
+      "dimensions": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "attach_to": "telo",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.7,
+        0.5,
+        0.4
+      ]
+    }
+  ]
+}

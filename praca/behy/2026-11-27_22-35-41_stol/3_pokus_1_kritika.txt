@@ -1,0 +1,5 @@
+STATUS: PROBLEMS
+- Nohy nie sú umiestnené tak, aby ich spodok dotýkal podlahy (z=0). Spodok nohy je v z = 0.35, takže je nedostatočne nízke.
+- Sedák sa nevráti do kocky, ktorá by mala mať výšku 0.75m (0.875m je príliš vysoká).
+- Tienidlo sa nevráti do kocky, ktorá by mala mať výšku 0.7m (1.575m je príliš vysoké).
+- Tienidlo je umiestnené za sedák a nad ním, čo je správne, ale je príliš vysoko.

@@ -1,0 +1,8 @@
+1. seat (cube) - main part, flat board at sitting height
+2. leg_front_left (cylinder) - under the seat, in the front left corner
+3. leg_front_right (cylinder) - under the seat, in the front right corner
+4. leg_back_left (cylinder) - under the seat, in the back left corner
+5. leg_back_right (cylinder) - under the seat, in the back right corner
+6. backrest (cube) - on top of the seat, at the back edge
+7. spindle_left (cylinder) - on the backrest, to the left of the center
+8. spindle_right (cylinder) - on the backrest, to the right of the center

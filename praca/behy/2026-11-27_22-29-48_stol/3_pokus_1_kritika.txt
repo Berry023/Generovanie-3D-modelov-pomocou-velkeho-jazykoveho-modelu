@@ -1,0 +1,4 @@
+STATUS: PROBLEMS
+- Nohy sa neumiestňujú v správnych miestach. Všetky nohy sú umiestnené na z=0.6, čo znamená, že ich spodok nedotýka podlahy (z=0).
+- Sedák sa umiestňuje na z=0.375, čo znamená, že jeho vrch nedotýka spodku noh.
+- Operadlo sa umiestňuje na z=0.9, čo znamená, že jeho vrch nedotýka spodku sedáka.

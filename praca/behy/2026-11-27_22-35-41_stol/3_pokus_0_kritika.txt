@@ -1,0 +1,5 @@
+STATUS: PROBLEMS
+- Nohy nie sú umiestnené tak, aby ich spodok dotýkal podlahy (z=0). Spodok nohy je v z = 0.35, takže je nedostatočne nízke.
+- Sedák dotýka sa vrch nôh spodku kovového tienidla. Vrch nohy je v z = 0.875 + 0.7 = 1.575, takže je nedostatočne nízke.
+- Sú časti vo vzájomne logických polohách? (Operadlo je za sedákom a nad ním, nie pod ním.)
+- Sú rozmery rozumné? (Stolička je vysoká cca 0.9m, nie 5m.)

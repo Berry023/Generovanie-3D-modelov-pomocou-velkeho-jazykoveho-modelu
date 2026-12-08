@@ -1,0 +1,149 @@
+{
+  "object_name": "dining_chair",
+  "parts": [
+    {
+      "name": "seat",
+      "primitive": "cube",
+      "dimensions": [
+        0.4,
+        0.45,
+        0.05
+      ],
+      "attach_to": "floor",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.4,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "name": "leg_front_left",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.5
+      ],
+      "attach_to": "seat",
+      "side": "bottom",
+      "position": "front_left",
+      "orientation": "up",
+      "color": [
+        0.4,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "name": "leg_front_right",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.5
+      ],
+      "attach_to": "seat",
+      "side": "bottom",
+      "position": "front_right",
+      "orientation": "up",
+      "color": [
+        0.4,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "name": "leg_back_left",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.5
+      ],
+      "attach_to": "seat",
+      "side": "bottom",
+      "position": "back_left",
+      "orientation": "up",
+      "color": [
+        0.4,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "name": "leg_back_right",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.5
+      ],
+      "attach_to": "seat",
+      "side": "bottom",
+      "position": "back_right",
+      "orientation": "up",
+      "color": [
+        0.4,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "name": "backrest",
+      "primitive": "cube",
+      "dimensions": [
+        0.4,
+        0.03,
+        0.9
+      ],
+      "attach_to": "seat",
+      "side": "top",
+      "position": "back",
+      "orientation": "up",
+      "color": [
+        0.4,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "name": "spindle_left",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.03,
+        0.03,
+        0.2
+      ],
+      "attach_to": "backrest",
+      "side": "top",
+      "position": "left",
+      "orientation": "left",
+      "color": [
+        0.4,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "name": "spindle_right",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.03,
+        0.03,
+        0.2
+      ],
+      "attach_to": "backrest",
+      "side": "top",
+      "position": "right",
+      "orientation": "right",
+      "color": [
+        0.4,
+        0.3,
+        0.2
+      ]
+    }
+  ]
+}

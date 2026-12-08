@@ -1,0 +1,50 @@
+{
+  "zadanie": "stôl",
+  "model_text": "qwen2.5:7b",
+  "model_kod": "qwen2.5-coder:7b",
+  "pocet_navrhov": 3,
+  "mock": false,
+  "spustenie": "2026-11-28T22:50:37",
+  "casy_s": {
+    "koncept": 9.8,
+    "plan": 4.5,
+    "navrh_0": 20.3,
+    "navrh_1": 12.9,
+    "navrh_2": 13.2,
+    "oprava_1": 16.7,
+    "oprava_2": 16.1,
+    "spolu": 93.5
+  },
+  "navrhy": [
+    {
+      "cislo": 0,
+      "chyby": 6,
+      "casti": 6
+    },
+    {
+      "cislo": 1,
+      "chyby": 6,
+      "casti": 6
+    },
+    {
+      "cislo": 2,
+      "chyby": 6,
+      "casti": 6
+    }
+  ],
+  "opravy": [
+    {
+      "cislo": 1,
+      "chyby": 6,
+      "casti": 6
+    },
+    {
+      "cislo": 2,
+      "chyby": 6,
+      "casti": 6
+    }
+  ],
+  "vybrany": "navrh_0",
+  "zostavajuce_chyby": 6,
+  "stav": "ok"
+}

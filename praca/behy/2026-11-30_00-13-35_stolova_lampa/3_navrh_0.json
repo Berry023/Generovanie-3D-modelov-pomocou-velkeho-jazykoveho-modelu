@@ -1,0 +1,59 @@
+{
+  "object_name": "desk_lamp",
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "sphere",
+      "dimensions": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "attach_to": "floor",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.5,
+        0.3,
+        0.1
+      ]
+    },
+    {
+      "name": "arm",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.02,
+        0.02,
+        0.5
+      ],
+      "attach_to": "base",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "name": "shade",
+      "primitive": "cone",
+      "dimensions": [
+        0.1,
+        0.1,
+        0.3
+      ],
+      "attach_to": "arm",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  ]
+}

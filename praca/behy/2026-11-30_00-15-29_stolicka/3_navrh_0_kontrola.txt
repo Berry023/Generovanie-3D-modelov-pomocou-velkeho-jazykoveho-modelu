@@ -1,0 +1,4 @@
+CHYBY (0):
+
+UPOZORNENIA (1):
+- Objekt bol postavený na podlahu (posun +0.50 m).

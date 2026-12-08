@@ -1,0 +1,113 @@
+{
+  "object_name": "bench",
+  "parts": [
+    {
+      "name": "seat",
+      "primitive": "cube",
+      "dimensions": [
+        1.2,
+        0.3,
+        0.06
+      ],
+      "attach_to": "floor",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.5,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "name": "support_left_front",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.45
+      ],
+      "attach_to": "seat",
+      "side": "bottom",
+      "position": "front_left",
+      "orientation": "up",
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "support_right_front",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.45
+      ],
+      "attach_to": "seat",
+      "side": "bottom",
+      "position": "front_right",
+      "orientation": "up",
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "support_left_back",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.45
+      ],
+      "attach_to": "seat",
+      "side": "bottom",
+      "position": "back_left",
+      "orientation": "up",
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "support_right_back",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.45
+      ],
+      "attach_to": "seat",
+      "side": "bottom",
+      "position": "back_right",
+      "orientation": "up",
+      "color": [
+        0.3,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "name": "top",
+      "primitive": "cube",
+      "dimensions": [
+        1.2,
+        0.3,
+        0.03
+      ],
+      "attach_to": "seat",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.5,
+        0.3,
+        0.2
+      ]
+    }
+  ]
+}

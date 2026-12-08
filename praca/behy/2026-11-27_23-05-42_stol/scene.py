@@ -1,0 +1,73 @@
+import bpy
+
+bpy.ops.object.select_all(action="SELECT")
+bpy.ops.object.delete()
+
+
+def add_part(name, primitive, location, scale, rotation_euler, color):
+    if primitive == "cube":
+        bpy.ops.mesh.primitive_cube_add(location=location)
+    elif primitive == "cylinder":
+        bpy.ops.mesh.primitive_cylinder_add(location=location)
+    elif primitive == "sphere":
+        bpy.ops.mesh.primitive_uv_sphere_add(location=location)
+    elif primitive == "cone":
+        bpy.ops.mesh.primitive_cone_add(location=location)
+
+    obj = bpy.context.active_object
+    obj.name = name
+    obj.scale = scale
+    obj.rotation_euler = rotation_euler
+
+    mat = bpy.data.materials.new(name=name + "_mat")
+    mat.use_nodes = True
+    bsdf = mat.node_tree.nodes["Principled BSDF"]
+    r, g, b = color
+    bsdf.inputs["Base Color"].default_value = (r, g, b, 1.0)
+    obj.data.materials.append(mat)
+
+
+
+add_part(
+    name="noha_vpred_lava",
+    primitive="cone",
+    location=(-0.6, 0.75, 0.375),
+    scale=(0.025, 0.025, 0.375),
+    rotation_euler=(0, 0, 0),
+    color=(0, 0, 0),
+)
+add_part(
+    name="noha_vpred_prava",
+    primitive="cone",
+    location=(0.6, 0.75, 0.375),
+    scale=(0.025, 0.025, 0.375),
+    rotation_euler=(0, 0, 0),
+    color=(0, 0, 0),
+)
+add_part(
+    name="noha_vzad_lava",
+    primitive="cone",
+    location=(-0.6, -0.75, 0.375),
+    scale=(0.025, 0.025, 0.375),
+    rotation_euler=(0, 0, 0),
+    color=(0, 0, 0),
+)
+add_part(
+    name="noha_vzad_prava",
+    primitive="cone",
+    location=(0.6, -0.75, 0.375),
+    scale=(0.025, 0.025, 0.375),
+    rotation_euler=(0, 0, 0),
+    color=(0, 0, 0),
+)
+add_part(
+    name="stôlisko",
+    primitive="cube",
+    location=(0, 0, 0.45),
+    scale=(0.75, 0.6, 0.0375),
+    rotation_euler=(0, 0, 0),
+    color=(0, 0, 0),
+)
+
+bpy.ops.object.light_add(type="SUN", location=(5, -5, 8))
+bpy.context.active_object.data.energy = 3.0

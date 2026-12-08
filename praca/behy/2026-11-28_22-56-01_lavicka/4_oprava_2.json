@@ -1,0 +1,167 @@
+{
+  "object_name": "lavička",
+  "parts": [
+    {
+      "name": "sedenie",
+      "primitive": "cube",
+      "dimensions": [
+        0.8,
+        0.15,
+        0.4
+      ],
+      "attach_to": "floor",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.8,
+        0.7
+      ]
+    },
+    {
+      "name": "zábranica_predna_lava",
+      "primitive": "cube",
+      "dimensions": [
+        0.05,
+        0.15,
+        0.4
+      ],
+      "attach_to": "sedenie",
+      "side": "left",
+      "position": "front",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.8,
+        0.7
+      ]
+    },
+    {
+      "name": "zábranica_predna_prava",
+      "primitive": "cube",
+      "dimensions": [
+        0.05,
+        0.15,
+        0.4
+      ],
+      "attach_to": "sedenie",
+      "side": "right",
+      "position": "front",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.8,
+        0.7
+      ]
+    },
+    {
+      "name": "zábranica_zadna_lava",
+      "primitive": "cube",
+      "dimensions": [
+        0.05,
+        0.15,
+        0.4
+      ],
+      "attach_to": "sedenie",
+      "side": "left",
+      "position": "back",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.8,
+        0.7
+      ]
+    },
+    {
+      "name": "zábranica_zadna_prava",
+      "primitive": "cube",
+      "dimensions": [
+        0.05,
+        0.15,
+        0.4
+      ],
+      "attach_to": "sedenie",
+      "side": "right",
+      "position": "back",
+      "orientation": "up",
+      "color": [
+        0.9,
+        0.8,
+        0.7
+      ]
+    },
+    {
+      "name": "opora_predna_lava",
+      "primitive": "cone",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.1
+      ],
+      "attach_to": "sedenie",
+      "side": "bottom",
+      "position": "front_left",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.3
+      ]
+    },
+    {
+      "name": "opora_predna_prava",
+      "primitive": "cone",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.1
+      ],
+      "attach_to": "sedenie",
+      "side": "bottom",
+      "position": "front_right",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.3
+      ]
+    },
+    {
+      "name": "opora_zadna_lava",
+      "primitive": "cone",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.1
+      ],
+      "attach_to": "sedenie",
+      "side": "bottom",
+      "position": "back_left",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.3
+      ]
+    },
+    {
+      "name": "opora_zadna_prava",
+      "primitive": "cone",
+      "dimensions": [
+        0.04,
+        0.04,
+        0.1
+      ],
+      "attach_to": "sedenie",
+      "side": "bottom",
+      "position": "back_right",
+      "orientation": "up",
+      "color": [
+        0.6,
+        0.4,
+        0.3
+      ]
+    }
+  ]
+}

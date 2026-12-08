@@ -1,0 +1,4 @@
+STATUS: PROBLEMS
+- Nohy sú umiestnené na rovnakej pozícii (x = -0.4 a x = 0.4). Nohy by mali byť umiestnené na opačnom strane.
+- Operadlo je umiestnené na viac ako 120 cm výške, čo je viac ako zadanej výšky 120 cm.
+- Sedák je umiestnený na viac ako 75 cm výške, čo je viac ako zadanej výšky 75 cm.

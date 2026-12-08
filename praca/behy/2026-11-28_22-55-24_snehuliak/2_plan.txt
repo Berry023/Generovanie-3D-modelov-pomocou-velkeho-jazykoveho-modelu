@@ -1,0 +1,4 @@
+1. základňa (kocka) - štvorcová plocha na podlahе, s rozmery 15 cm na 15 cm
+2. tloko (guľa) - kruhový objekt spojený s základňou, na jednom konci
+3. telo (kužeľ) - symetrický objekt s základňou ako guľa a vrcholom, s výškou približne 30 cm, spojené s tlokom
+4. hlava (guľa) - malý kruhový objekt na vrchole kužeľa, symetrický a konvexný

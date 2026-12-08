@@ -1,0 +1,59 @@
+{
+  "object_name": "stolova_lampa",
+  "parts": [
+    {
+      "name": "podstavec",
+      "primitive": "sphere",
+      "dimensions": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "attach_to": "floor",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "rameno",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.02,
+        0.02,
+        0.4
+      ],
+      "attach_to": "podstavec",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "tienidlo",
+      "primitive": "cone",
+      "dimensions": [
+        0.05,
+        0.05,
+        0.2
+      ],
+      "attach_to": "rameno",
+      "side": "top",
+      "position": "center",
+      "orientation": "down",
+      "color": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

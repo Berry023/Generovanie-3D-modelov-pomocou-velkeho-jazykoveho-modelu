@@ -1,0 +1,15 @@
+{
+  "zadanie": "stôl",
+  "model_text": "qwen2.5:7b",
+  "model_kod": "qwen2.5-coder:7b",
+  "pocet_navrhov": 3,
+  "mock": false,
+  "spustenie": "2026-11-28T22:49:15",
+  "casy_s": {
+    "koncept": 3.9,
+    "spolu": 3.9
+  },
+  "navrhy": [],
+  "opravy": [],
+  "stav": "chyba: Failed to connect to Ollama. Please check that Ollama is downloaded, running and accessible. https://ollama.com/download"
+}

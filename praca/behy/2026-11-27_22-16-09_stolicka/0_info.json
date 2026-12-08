@@ -1,0 +1,10 @@
+{
+  "zadanie": "stolicka",
+  "model": "qwen2.5-coder:7b",
+  "mock": true,
+  "spustenie": "2026-11-27T22:16:09",
+  "casy_s": {
+    "spolu": 0.0
+  },
+  "stav": "ok"
+}

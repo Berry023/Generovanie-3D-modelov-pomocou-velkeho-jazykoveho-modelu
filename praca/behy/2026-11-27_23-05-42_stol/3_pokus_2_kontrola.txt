@@ -1,0 +1,4 @@
+CHYBY (1):
+- Časť 'stôlisko' visí vo vzduchu: nedotýka sa žiadnej časti spojenej so zemou. Najbližšia je 'noha_vpred_lava', medzera 0.12 m (x: 0.00, y: 0.12, z: 0.00).
+
+UPOZORNENIA (0):

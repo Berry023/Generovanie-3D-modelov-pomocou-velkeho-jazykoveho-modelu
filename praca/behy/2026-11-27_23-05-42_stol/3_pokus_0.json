@@ -1,0 +1,125 @@
+{
+  "object_name": "stol",
+  "parts": [
+    {
+      "name": "noha_vpred_lava",
+      "primitive": "cone",
+      "location": [
+        -0.6,
+        0.75,
+        0.375
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        0.75
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "noha_vpred_prava",
+      "primitive": "cone",
+      "location": [
+        0.6,
+        0.75,
+        0.375
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        0.75
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "noha_vzad_lava",
+      "primitive": "cone",
+      "location": [
+        -0.6,
+        -0.75,
+        0.375
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        0.75
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "noha_vzad_prava",
+      "primitive": "cone",
+      "location": [
+        0.6,
+        -0.75,
+        0.375
+      ],
+      "dimensions": [
+        0.05,
+        0.05,
+        0.75
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "stôlisko",
+      "primitive": "cube",
+      "location": [
+        0,
+        0,
+        0.375
+      ],
+      "dimensions": [
+        1.5,
+        1.2,
+        0.075
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

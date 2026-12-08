@@ -1,0 +1,26 @@
+{
+  "zadanie": "lavička",
+  "model_text": "qwen2.5:7b",
+  "model_kod": "qwen2.5-coder:7b",
+  "pocet_navrhov": 3,
+  "prompty": "en",
+  "mock": false,
+  "spustenie": "2026-11-30T00:15:57",
+  "casy_s": {
+    "koncept": 7.3,
+    "plan": 2.2,
+    "navrh_0": 14.7,
+    "spolu": 24.1
+  },
+  "navrhy": [
+    {
+      "cislo": 0,
+      "chyby": 0,
+      "casti": 6
+    }
+  ],
+  "opravy": [],
+  "vybrany": "navrh_0",
+  "zostavajuce_chyby": 0,
+  "stav": "ok"
+}

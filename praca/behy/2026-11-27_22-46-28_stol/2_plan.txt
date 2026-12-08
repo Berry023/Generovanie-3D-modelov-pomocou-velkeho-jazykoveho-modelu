@@ -1,0 +1,5 @@
+1. noha_predna_lava (valec) - vertikálny pilier vľavo vpredu, od podlahy k stôlisku
+2. noha_predna_prava (valec) - vertikálny pilier vpravo vpredu, od podlahy k stôlisku
+3. noha_zadna_lava (valec) - vertikálny pilier vľavo vzadu, od podlahy k stôlisku
+4. noha_zadna_prava (valec) - vertikálny pilier vpravo vzadu, od podlahy k stôlisku
+5. stôlisko (obdélník) - plochá část na povrchu, na ktorej sa môže ležať niečo alebo sa na nej môže sedať

@@ -1,0 +1,113 @@
+{
+  "object_name": "klasicky_dreveny_stol",
+  "parts": [
+    {
+      "name": "noha_lava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.075,
+        0.075,
+        0.75
+      ],
+      "attach_to": "floor",
+      "side": "left",
+      "position": "front",
+      "orientation": "up",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "noha_prava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.075,
+        0.075,
+        0.75
+      ],
+      "attach_to": "floor",
+      "side": "right",
+      "position": "front",
+      "orientation": "up",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "noha_zadna_lava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.075,
+        0.075,
+        0.75
+      ],
+      "attach_to": "floor",
+      "side": "back",
+      "position": "front",
+      "orientation": "up",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "noha_zadna_prava",
+      "primitive": "cylinder",
+      "dimensions": [
+        0.075,
+        0.075,
+        0.75
+      ],
+      "attach_to": "floor",
+      "side": "back",
+      "position": "front",
+      "orientation": "up",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "stolcek",
+      "primitive": "cube",
+      "dimensions": [
+        0.7,
+        0.7,
+        0.05
+      ],
+      "attach_to": "floor",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "stol",
+      "primitive": "cube",
+      "dimensions": [
+        0.6,
+        0.6,
+        0.1
+      ],
+      "attach_to": "stolcek",
+      "side": "top",
+      "position": "center",
+      "orientation": "up",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

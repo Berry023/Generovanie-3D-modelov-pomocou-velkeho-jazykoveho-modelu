@@ -1,0 +1,9 @@
+CHYBY (6):
+- Časti 'noha_predna_lava' a 'noha_predna_prava' sú na rovnakom mieste [0.00, 0.00, 0.15] s rovnakými rozmermi. Ak ide o dve rôzne časti, daj im inú position alebo side.
+- Časti 'noha_predna_lava' a 'noha_zadna_lava' sú na rovnakom mieste [0.00, 0.00, 0.15] s rovnakými rozmermi. Ak ide o dve rôzne časti, daj im inú position alebo side.
+- Časti 'noha_predna_lava' a 'noha_zadna_prava' sú na rovnakom mieste [0.00, 0.00, 0.15] s rovnakými rozmermi. Ak ide o dve rôzne časti, daj im inú position alebo side.
+- Časti 'noha_predna_prava' a 'noha_zadna_lava' sú na rovnakom mieste [0.00, 0.00, 0.15] s rovnakými rozmermi. Ak ide o dve rôzne časti, daj im inú position alebo side.
+- Časti 'noha_predna_prava' a 'noha_zadna_prava' sú na rovnakom mieste [0.00, 0.00, 0.15] s rovnakými rozmermi. Ak ide o dve rôzne časti, daj im inú position alebo side.
+- Časti 'noha_zadna_lava' a 'noha_zadna_prava' sú na rovnakom mieste [0.00, 0.00, 0.15] s rovnakými rozmermi. Ak ide o dve rôzne časti, daj im inú position alebo side.
+
+UPOZORNENIA (0):

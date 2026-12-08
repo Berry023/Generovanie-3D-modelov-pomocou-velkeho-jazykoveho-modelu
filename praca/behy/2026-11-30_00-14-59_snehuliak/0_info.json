@@ -1,0 +1,26 @@
+{
+  "zadanie": "snehuliak",
+  "model_text": "qwen2.5:7b",
+  "model_kod": "qwen2.5-coder:7b",
+  "pocet_navrhov": 3,
+  "prompty": "en",
+  "mock": false,
+  "spustenie": "2026-11-30T00:14:59",
+  "casy_s": {
+    "koncept": 6.5,
+    "plan": 2.5,
+    "navrh_0": 15.9,
+    "spolu": 25.0
+  },
+  "navrhy": [
+    {
+      "cislo": 0,
+      "chyby": 0,
+      "casti": 8
+    }
+  ],
+  "opravy": [],
+  "vybrany": "navrh_0",
+  "zostavajuce_chyby": 0,
+  "stav": "ok"
+}

@@ -1,0 +1,5 @@
+1. top (cube) - main part, flat board at table height, 120 cm long and 70 cm wide
+2. leg_front_left (cylinder) - under the top, in the front left corner
+3. leg_front_right (cylinder) - under the top, in the front right corner
+4. leg_back_left (cylinder) - under the top, in the back left corner
+5. leg_back_right (cylinder) - under the top, in the back right corner

@@ -1,0 +1,149 @@
+{
+  "object_name": "stol",
+  "parts": [
+    {
+      "name": "noha_predna_lava",
+      "primitive": "cube",
+      "location": [
+        -0.5,
+        0.5,
+        0.35
+      ],
+      "dimensions": [
+        0.1,
+        0.1,
+        0.7
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "noha_predna_prava",
+      "primitive": "cube",
+      "location": [
+        0.5,
+        0.5,
+        0.35
+      ],
+      "dimensions": [
+        0.1,
+        0.1,
+        0.7
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "noha_zadna_lava",
+      "primitive": "cube",
+      "location": [
+        -0.5,
+        -0.5,
+        0.35
+      ],
+      "dimensions": [
+        0.1,
+        0.1,
+        0.7
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "noha_zadna_prava",
+      "primitive": "cube",
+      "location": [
+        0.5,
+        -0.5,
+        0.35
+      ],
+      "dimensions": [
+        0.1,
+        0.1,
+        0.7
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "sedak",
+      "primitive": "cube",
+      "location": [
+        0,
+        0,
+        0.875
+      ],
+      "dimensions": [
+        1.0,
+        1.0,
+        0.075
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "kovový_tienidlo",
+      "primitive": "cube",
+      "location": [
+        0,
+        0,
+        1.575
+      ],
+      "dimensions": [
+        1.0,
+        0.1,
+        0.7
+      ],
+      "rotation_euler": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

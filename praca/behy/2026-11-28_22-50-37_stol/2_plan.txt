@@ -1,0 +1,6 @@
+1. noha_lava (valec) - vľavo od stôlčeka
+2. noha_prava (valec) - vpravo od stôlčeka
+3. noha_zadna_lava (valec) - vľavo od stôlčeka, vzadu
+4. noha_zadna_prava (valec) - vpravo od stôlčeka, vzadu
+5. stôlček (kocka) - horizontálny panel pôl štvrteľného stôlčeka
+6. stôl (kocka) - hlavná plocha stôla nad nohami, rozložená pod stôlčkom
